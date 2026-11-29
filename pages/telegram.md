@@ -1,5 +1,5 @@
 ---
-title: Rust in Telegram
+title: Rust on Telegram
 timestamp: 2026-11-17T10:30:01
 author:
 published: false
