@@ -4,7 +4,8 @@ branch: main
 site_name: Rust programming language
 author_name: Gábor Szabó
 link_to_source: true
-footer: Get extra content and notifications in the [Rust Maven newsletter](/subscribe)!.
+footer: "[Online Rust events](https://live.code-maven.com/rust). - "
+#footer: Get extra content and notifications in the [Rust Maven newsletter](/subscribe)!.
 tags:
   title: Tags
   description: Articles about Rust with tags
