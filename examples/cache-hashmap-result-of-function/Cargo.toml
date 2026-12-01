@@ -4,4 +4,4 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-cached = "2.0.2"
+cached = "4.2.0"
