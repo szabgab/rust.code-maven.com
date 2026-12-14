@@ -5,4 +5,4 @@ edition = "2024"
 
 [dependencies]
 futures = "0.3.30"
-sea-orm = { version = "1.0.1", features = ["sqlx-sqlite", "runtime-async-std-native-tls", "macros"] }
+sea-orm = { version = "2.0.4", features = ["sqlx-sqlite", "runtime-async-std-native-tls", "macros"] }

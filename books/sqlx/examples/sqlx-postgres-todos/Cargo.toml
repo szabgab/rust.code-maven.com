@@ -5,7 +5,7 @@ edition = "2018"
 
 [dependencies]
 anyhow = "1.0.58"
-sqlx = { version = "0.8.6", features = ["postgres", "runtime-tokio", "tls-native-tls"] }
+sqlx = { version = "0.9.1", features = ["postgres", "runtime-tokio", "tls-native-tls"] }
 clap = { version = "4.4.7", features = ["derive"] }
 tokio = { version = "1.25.0", features = ["rt", "macros"]}
 dotenvy = "0.15.7"
