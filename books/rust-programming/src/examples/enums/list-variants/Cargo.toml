@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-strum = "0.26.3"
-strum_macros = "0.26.4"
+strum = "0.28.0"
+strum_macros = "0.28.0"

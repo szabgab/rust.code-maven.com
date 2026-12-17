@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-surrealdb = { version = "1.1", features = ["kv-mem"] }
+surrealdb = { version = "2.7", features = ["kv-mem"] }
 serde = { version = "1.0", features = ["derive"] }
 tokio = { version = "1.35", features = ["macros", "rt-multi-thread"] }
 

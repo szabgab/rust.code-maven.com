@@ -7,4 +7,4 @@ edition = "2024"
 
 [dependencies]
 log = "0.4"
-simple_logger = { version = "4.3", features = ["stderr"] }
+simple_logger = { version = "5.2", features = ["stderr"] }

@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "fork"
-version = "0.1.23"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "60e74d3423998a57e9d906e49252fb79eb4a04d5cdfe188fb1b7ff9fc076a8ed"
+checksum = "5d11ade641d9b2dee55b7704802a27aa5208d968165355a281fc72ab2e9b2f01"
 dependencies = [
  "libc",
 ]

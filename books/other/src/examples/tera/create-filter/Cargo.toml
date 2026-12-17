@@ -4,4 +4,4 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-tera = "1.20.0"
+tera = "2.4.0"

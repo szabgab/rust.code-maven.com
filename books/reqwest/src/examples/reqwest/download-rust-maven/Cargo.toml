@@ -5,5 +5,5 @@ edition = "2024"
 
 [dependencies]
 regex = "1.10.5"
-reqwest = "0.12.5"
+reqwest = "0.13.5"
 tokio = { version = "1.38.1", features = ["full"] }
