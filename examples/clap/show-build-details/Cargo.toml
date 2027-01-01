@@ -9,8 +9,8 @@ edition = "2021"
 
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
-shadow-rs = "0.26"
+shadow-rs = "2.0"
 
 
 [build-dependencies]
-shadow-rs = "0.26"
+shadow-rs = "2.0"

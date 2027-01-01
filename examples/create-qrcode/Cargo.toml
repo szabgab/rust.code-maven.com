@@ -7,4 +7,4 @@ edition = "2021"
 
 [dependencies]
 image = "0.25"
-qrcode = "0.14.1"
+qrcode = "0.15.0"
